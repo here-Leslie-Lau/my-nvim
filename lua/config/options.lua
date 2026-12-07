@@ -1,5 +1,5 @@
 -- Hint: use `:h <option>` to figure out the meaning if needed
-if vim.env.SSH_TTY and vim.env.ZELLIJ then
+if vim.env.TERM == 'xterm-rex' or (vim.env.SSH_TTY and vim.env.ZELLIJ) then
     vim.g.clipboard = 'osc52'
 end
 
